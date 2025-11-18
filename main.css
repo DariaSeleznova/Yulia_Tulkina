@@ -1,0 +1,885 @@
+@font-face {
+    font-family: Montserrat;
+    src: url(./font/static/Montserrat-Medium.ttf);
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: Montserrat;
+    src: url(./font/static/Montserrat-SemiBold.ttf);
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: Montserrat;
+    src: url(./font/static/Montserrat-Bold.ttf);
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: Montserrat;
+    src: url(./font/static/Montserrat-ExtraBold.ttf);
+    font-weight: 800;
+}
+
+/*==================main_style================*/
+
+/*======body=====*/
+
+body {
+    margin: 30px auto;
+    font-family: Montserrat;
+}
+
+body p {
+    letter-spacing: 1px;
+    color: rgba(16, 16, 16, 1);
+    font-weight: 500;
+    font-size: 16px;
+    font-family: Montserrat;
+}
+
+body h1 {
+    font-size: 60px;
+    font-weight: 700;
+}
+
+body button {
+    background-color: white;
+    border: 1px solid rgba(165, 36, 36, 1);
+    color: rgba(165, 36, 36, 1);
+}
+
+body h3 {
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.container {
+    margin: auto;
+    width: 1170px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+.shadow {
+    box-shadow: 0 0 4px rgb(222, 221, 221);
+}
+
+
+/*====header===*/
+
+header {
+    align-items: center;
+    text-align: center;
+    padding-bottom: 25px;
+}
+
+header img {
+    width: 105px;
+    height: 60px;
+}
+
+header a {
+    margin: 25px;
+    text-decoration: none;
+    font-size: 16px;
+    color: rgba(16, 16, 16, 1);
+    letter-spacing: 1px;
+    transition: color 0.5s ease;
+}
+
+header a:hover {
+    background-color: rgba(165, 36, 36, 0.8);
+    color: white;
+    padding: 30px;
+}
+
+header p {
+    color: rgba(165, 36, 36, 1);
+}
+
+/*====main====*/
+
+
+/*==section1*/
+
+.intro {
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+.intro_contect {
+    align-items: center;
+}
+
+.intro_contect h1 {
+    margin-bottom: 0;
+    font-family: Montserrat;
+    font-weight: 800;
+    font-size: 80px;
+    color: rgba(35, 35, 35, 1);
+    text-shadow: 0 5px 5px rgb(90, 90, 90);
+}
+
+.intro_contect h1:first-child {
+    margin-top: 90px;
+}
+
+.intro_contect h1:nth-child(2) {
+    margin-top: 0;
+}
+
+.intro_contect p {
+    font-size: 23px;
+}
+
+.intro_contect button {
+    margin-top: 60px;
+    width: 336px;
+    height: 60px;
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+/*==section2==*/
+
+.about-me {
+    margin: 150px auto 150px auto;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.about-me__profile {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 344px;
+
+}
+
+.about-me__profile {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 344px;
+    height: 561px;
+}
+
+.about-me__profile img {
+    position: relative;
+    left: 60px;
+}
+
+.about-me__details {
+    width: 674px;
+}
+
+.about-me__details p {
+    letter-spacing: 2px;
+}
+
+.about-me__details .shadow {
+    width: 567px;
+    height: 330px;
+    display: flex;
+    margin-left: 100px;
+}
+
+.about-me__details img {
+    width: 642px;
+    height: 268px;
+    position: relative;
+    left: -100px;
+    position: relative;
+    top: 30px;
+}
+
+.about-me h3 {
+    font-size: 20px;
+    color: rgba(165, 36, 36, 1);
+}
+
+/*==section3==*/
+.portfolio {
+    flex-direction: column;
+    margin: 150px auto 150px auto;
+}
+
+.portfolio__grid {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.portfolio__card {
+    width: 377px;
+}
+
+.portfolio__card img {
+    width: 377px;
+    height: 567px;
+}
+
+.portfolio__card h3 {
+    font-size: 21px;
+    color: rgba(16, 16, 16, 1);
+}
+
+.portfolio__card p {
+    letter-spacing: 2px;
+}
+
+.portfolio__card button {
+    width: 202px;
+    height: 60px;
+    font-size: 16px;
+}
+
+/*==section4==*/
+
+.pricing {
+    flex-direction: column;
+    margin: 0 auto 150px auto;
+}
+
+.pricing h1 {
+    margin: 120px 0 120px 0;
+}
+
+.pricing__list {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.pricing__card {
+    width: 509px;
+    height: 510px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pricing__card div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+}
+
+.pricing__card img {
+    width: 290px;
+    height: 290px;
+    position: relative;
+    top: -40px
+}
+
+.pricing__card table {
+    width: 100%;
+    padding: 0 40px 0 40px;
+}
+
+.pricing__card caption {
+    font-family: Montserrat;
+    font-size: 24px;
+    color: rgba(165, 36, 36, 1);
+    text-align: center;
+    padding-bottom: 25px;
+}
+
+.pricing__card thead {
+    padding: 25px 40px 25px 40px;
+}
+
+.pricing__card td:nth-child(2) {
+    text-align: end;
+    font-weight: bold;
+}
+
+.pricing__card td {
+    font-family: Montserrat;
+    font-size: 14px;
+    color: rgba(35, 35, 35, 1);
+}
+
+.pricing__card h2 {
+    font-size: 36px;
+    color: rgba(165, 36, 36, 1);
+}
+
+.pricing__card button {
+    width: 249px;
+    height: 60px;
+    margin: 25px 30px 25px 30px;
+    font-size: 16px;
+}
+
+/*==section5==*/
+.contact {
+    align-items: center;
+    text-align: center;
+}
+
+.contact__photos {
+    display: flex;
+    flex-direction: row;
+}
+
+.contact__photos img:nth-child(1) {
+    width: 285px;
+    height: 492px;
+    position: relative;
+    top: 50px;
+}
+
+.contact__photos img:nth-child(2) {
+    width: 329px;
+    height: 585px;
+    position: relative;
+    left: -50px;
+}
+
+.contact form input {
+    width: 502px;
+    margin: 0 0 0 40px;
+    padding: 5px 0 5px 10px;
+    height: 60px;
+    font-size: 20px;
+    color: rgba(35, 35, 35, 0.35);
+}
+
+.contact form input:first-child {
+    margin-bottom: 40px;
+}
+
+.contact form textarea {
+    width: 476px;
+    height: 200px;
+    font-size: 20px;
+    color: rgba(35, 35, 35, 0.75);
+    letter-spacing: 1px;
+    padding: 18px;
+    margin: 40px 0 40px 40px;
+}
+
+.contact form button {
+    width: 515px;
+    height: 60px;
+    margin: 0 0 0 40px;
+    font-size: 25px;
+    letter-spacing: 1px;
+}
+
+
+/*====footer====*/
+footer {
+    margin-top: 100px;
+    border-top: 2px solid rgb(66, 66, 66);
+}
+
+.footer__content {
+    align-items: center;
+    text-align: center;
+}
+
+footer p {
+    color: rgba(165, 36, 36, 1);
+    font-size: 30px;
+    font-weight: 600;
+}
+
+footer a {
+    margin: 27px;
+}
+
+.footer__socials img {
+    width: 30px;
+    height: 30px;
+}
+
+.footer__socials .facebook {
+    width: 12px;
+    height: 27px;
+}
+
+/*====================media=======================*/
+
+
+/*==========media1200px===========*/
+
+@media(max-width:1200px) {
+    body p {
+        letter-spacing: 1px;
+        color: rgba(16, 16, 16, 1);
+        font-weight: 500;
+        font-size: 13px;
+    }
+
+    .container {
+        width: 990px;
+        justify-content: space-between;
+
+    }
+
+    .header img {
+        width: 99px;
+        height: 55px;
+    }
+
+    .header a:hover {
+        padding: 22px;
+    }
+
+    header p {
+        color: rgba(165, 36, 36, 1);
+    }
+
+    .intro img {
+        width: 540px;
+        height: 542px;
+    }
+
+    .intro_contect h1 {
+        font-size: 64px;
+    }
+
+    .intro p {
+        font-size: 18px;
+    }
+
+    .intro button {
+        width: 270px;
+        height: 48px;
+        letter-spacing: normal;
+    }
+
+    .about-me__profile {
+        align-items: center;
+        width: 270px;
+        height: 449px;
+    }
+
+    .about-me__profile img {
+        position: relative;
+        left: 48px;
+    }
+
+    .about-me__details {
+        width: 540px;
+    }
+
+    .about-me__details p {
+        letter-spacing: 1px;
+    }
+
+    .about-me__details .shadow {
+        width: 550px;
+        height: 280px;
+        margin-left: 0;
+    }
+
+    .about-me__details img {
+        width: 513px;
+        height: 215px;
+        position: relative;
+        left: -30px;
+        position: relative;
+        top: 30px;
+    }
+
+    .about-me h3 {
+        font-size: 16px;
+        color: rgba(165, 36, 36, 1);
+    }
+
+    .portfolio {
+        margin: 50px 0 50px 0;
+    }
+
+    .portfolio__grid {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+
+    .portfolio__card {
+        width: 990px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        margin: 20px;
+    }
+
+    .portfolio__card img {
+        width: 226px;
+        height: 340px;
+    }
+
+    .portfolio__card div {
+        width: 50%;
+    }
+
+    .pricing h1 {
+        margin: 20px 0 20px 0;
+    }
+
+    .pricing__card {
+        width: 480px;
+        height: 480px;
+    }
+
+    .pricing__card img {
+        width: 250px;
+        height: 250px;
+        position: relative;
+        top: -35px
+    }
+
+    .contact__photos img:nth-child(1) {
+        width: 228px;
+        height: 394px;
+        position: relative;
+        top: 50px;
+    }
+
+    .contact__photos img:nth-child(2) {
+        width: 263px;
+        height: 468px;
+        position: relative;
+        left: -40px;
+    }
+
+    .contact form input {
+        width: 401px;
+        height: 48px;
+        font-size: 16px;
+    }
+
+    .contact form textarea {
+        width: 381px;
+        height: 160px;
+        font-size: 20px;
+        margin: 40px 0 40px 40px;
+    }
+
+    .contact form button {
+        width: 412px;
+        height: 48px;
+    }
+
+    footer p {
+        color: rgba(165, 36, 36, 1);
+        font-size: 30px;
+        font-weight: 600;
+    }
+}
+
+/*==========media990px============*/
+
+@media(max-width:990px) {
+    body h1 {
+        font-size: 50px;
+    }
+
+    .container {
+        width: 760px;
+    }
+
+
+    header {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    header .logo {
+        order: 1;
+        width: 50%;
+        text-align: left;
+    }
+
+    header .phone {
+        order: 2;
+        width: 50%;
+        text-align: right;
+    }
+
+    header .nav {
+        order: 3;
+        width: 100%;
+        margin-top: 35px;
+        text-align: center;
+    }
+
+    .intro img {
+        width: 432px;
+        height: 444px;
+    }
+
+    .intro_contect h1 {
+        font-size: 60px;
+    }
+
+    .about-me__profile {
+        width: 275px;
+        height: 377px;
+    }
+
+    .about-me__profile img {
+        width: 222px;
+        height: 297px;
+        position: relative;
+        left: 40px;
+    }
+
+    .about-me__details {
+        width: 440px;
+    }
+
+    .about-me__details img {
+        width: 410px;
+        height: 172px;
+        position: relative;
+        left: -15px;
+        position: relative;
+        top: 15px;
+    }
+
+    .about-me__details .shadow {
+        width: 440px;
+        height: 225px;
+        margin-left: 0;
+    }
+
+    .about-me h3 {
+        font-size: 14px;
+    }
+
+    .about-me p {
+        letter-spacing: normal;
+        font-size: 12px;
+    }
+
+    .portfolio__card {
+        width: 770px;
+    }
+
+    .pricing__card {
+        width: 360px;
+        height: 390px;
+    }
+
+    .pricing__card img {
+        width: 200px;
+        height: 200px;
+        position: relative;
+        top: -20px
+    }
+
+    .pricing__card h2 {
+        font-size: 20px;
+    }
+
+    .pricing__card caption {
+        font-size: 15px;
+    }
+
+    .pricing__card button {
+        width: 160px;
+        height: 40px;
+    }
+
+    .contact__photos img:nth-child(1) {
+        width: 182px;
+        height: 315px;
+        position: relative;
+        top: 40px;
+    }
+
+    .contact__photos img:nth-child(2) {
+        width: 210px;
+        height: 374px;
+        position: relative;
+        left: -30px;
+    }
+
+    .contact form input:first-child {
+        margin-bottom: 15px;
+    }
+
+    .contact form input {
+        width: 340px;
+        height: 48px;
+        font-size: 16px;
+        padding: 0;
+        font-size: 14px;
+    }
+
+    .contact form textarea {
+        width: 305px;
+        height: 140px;
+        font-size: 20px;
+        margin: 20px 0 20px 40px;
+        font-size: 16px;
+    }
+
+    .contact form button {
+        width: 340px;
+        height: 40px;
+    }
+
+    footer {
+        margin-top: 80px;
+        padding-top: 20px;
+    }
+
+    footer p {
+        font-size: 20px;
+    }
+
+    .footer__socials img {
+        width: 25px;
+        height: 25px;
+    }
+
+    .footer__socials .facebook {
+        width: 10px;
+        height: 22px;
+    }
+
+
+
+}
+
+/*==========media770px============*/
+
+@media(max-width:762px) {
+
+    body {
+        margin: 15px auto;
+    }
+
+    body p {
+        letter-spacing: normal;
+        font-size: 14px;
+    }
+
+    body h1 {
+        font-size: 40px;
+    }
+
+    body h3 {
+        letter-spacing: normal;
+    }
+
+    .container {
+        width: 480px;
+        flex-direction: column;
+    }
+
+    header {
+        display: flex;
+        flex-wrap: nowrap;
+        flex-direction: column;
+    }
+
+    header .nav {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    header a {
+        font-size: 12px;
+    }
+
+    header .logo {
+        text-align: center;
+    }
+
+    header a {
+        margin: 15px;
+    }
+
+    header .phone {
+        text-align: center;
+    }
+
+    .intro_contect h1:first-child {
+        margin-top: 35px;
+    }
+
+    .about-me {
+        margin: 20px auto 25px auto;
+    }
+
+    .portfolio__card {
+        width: 100%;
+    }
+
+    .portfolio imd {
+        width: 200px;
+        height: 300px;
+    }
+
+    .portfolio__card div {
+        text-align: center;
+    }
+
+    .pricing {
+        margin: 20px auto 20px auto;
+    }
+
+    .pricing__list {
+        flex-direction: column;
+    }
+
+    .pricing__card {
+        margin: 50px;
+    }
+
+    .contact {
+        flex-direction: column-reverse;
+    }
+
+    .contact form input:first-child {
+        margin-bottom: 15px;
+    }
+
+    .contact form input {
+        margin: auto;
+        width: 430px;
+        height: 48px;
+    }
+
+    .contact form textarea {
+        width: 400px;
+        height: 140px;
+        font-size: 20px;
+        margin: 20px;
+
+    }
+
+    .contact form button {
+        margin: auto;
+        width: 440px;
+        height: 40px;
+    }
+
+    .contact__photos {
+        margin: 30px;
+    }
+
+    footer {
+        margin-top: 80px;
+    }
+
+    footer p {
+        font-size: 16px;
+    }
+}

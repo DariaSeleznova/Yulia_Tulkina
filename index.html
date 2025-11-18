@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yulia_Tulkina</title>
+    <link rel="stylesheet" href="./main.css">
+</head>
+
+<body>
+    <header class="container">
+        <div class="logo">
+            <img src="./image/logo.png" alt="logo">
+        </div>
+        <div class="nav">
+            <a href="#about-me">Обо мне</a>
+            <a href="#portfolio">Портфолио</a>
+            <a href="#pricing">Цены</a>
+            <a href="#contact">Записаться</a>
+        </div>
+        <div class="phone">
+            <p>+380 (96 ) 119 54 04</p>
+        </div>
+    </header>
+    <main>
+        <section class="intro container">
+            <div class="intro_contect">
+                <h1>Юлия</h1>
+                <h1>Тюлькина</h1>
+                <p>фотограф/видеооператор</p>
+                <button>Записаться на фотосессию</button>
+            </div>
+            <div>
+                <img src="./image/image_visitingCard.png" alt="Yulia">
+            </div>
+        </section>
+        <section id="about-me" class="about-me container">
+            <div>
+                <h1>Обо мне</h1>
+                <div class="about-me__profile shadow">
+                    <img src="./image/about_me__photo--left.png" alt="Yulia_About_Me">
+                    <h3>Юлия Тюлькина </h3>
+                </div>
+            </div>
+            <div class="about-me__details ">
+                <h3>Привет! Меня зовут Юля, я фотограф из Винницы</h3>
+                <p>Занимаюсь фотографией более 2 лет. Люблю живые, естественные, теплые и эмоциональные кадры. Умею
+                    работать <br>с такими инструментами как Photoshop, Lightroom.</p>
+                <p>Фотография для меня - это способ показать прекрасное в простоте,<br>
+                    то есть открыть занавес изящного и
+                    ненавязчивого.
+                    Видеосъёмка является чем-то по особенному ценным, ведь можно запечатлеть момент навсегда и при этом
+                    оставить отпечаток в истории.</p>
+                <div class="shadow">
+                    <img src="./image/about-me__photo--right.png" alt="Yulia_About_Me">
+                </div>
+            </div>
+        </section>
+        <section id="portfolio" class="portfolio container">
+            <h1>Портфолио</h1>
+            <div class="portfolio__grid">
+                <div class="portfolio__card">
+                    <img src="./image/image_card1.png" alt="photo-card">
+                    <div>
+                        <h3>Теплые фото у дома</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+                        <button>Все фото</button>
+                    </div>
+                </div>
+                <div class="portfolio__card">
+                    <img src="./image/image_card2.png" alt="photo-card">
+                    <div>
+                        <h3>Утренняя видеосъёмка</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quidem deserunt odio eos
+                            accusantium
+                            temporibus, provident quasi.</p>
+                        <button>Все фото</button>
+                    </div>
+                </div>
+                <div class="portfolio__card">
+                    <img src="./image/image_card3.png" alt="photo-card">
+                    <div>
+                        <h3>Фотосессия с цветами</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat non assumenda iure.</p>
+                        <button>Все фото</button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section id="pricing" class="pricing container">
+            <h1>Цены</h1>
+            <div class="pricing__list">
+                <div class="pricing__card shadow">
+                    <img src="./image/image_price1.png" alt="image-price">
+                    <table>
+                        <caption>Фотосессия</caption>
+                        <thead>
+                            <tr>
+                                <td>Продолжительность</td>
+                                <td>1 час</td>
+                            </tr>
+                            <tr>
+                                <td>Время обработки фото</td>
+                                <td>5 дней</td>
+                            </tr>
+                            <tr>
+                                <td>Количество фото</td>
+                                <td>20 шт</td>
+                            </tr>
+                        </thead>
+                    </table>
+                    <div>
+                        <h2>200грн</h2>
+                        <button>Заказать сейча</button>
+                    </div>
+                </div>
+                <div class="pricing__card shadow">
+                    <img src="./image/image_price2.png" alt="image-price">
+                    <table>
+                        <caption>Видеосъёмка</caption>
+                        <thead>
+                            <tr>
+                                <td>Продолжительность</td>
+                                <td>1 час</td>
+                            </tr>
+                            <tr>
+                                <td>Время обработки фото</td>
+                                <td>5 дней</td>
+                            </tr>
+                            <tr>
+                                <td>Количество фото</td>
+                                <td>20 шт</td>
+                            </tr>
+                        </thead>
+                    </table>
+                    <div>
+                        <h2>300грн</h2>
+                        <button>Заказать сейча</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="contact container">
+            <div class="contact__photos">
+                <img src="./image/image_form_fond.png" alt="pfoto-contact">
+                <img src="./image/image_form.png" alt="pfoto-contact">
+            </div>
+            <form action="#" method="post">
+                <input type="text" id="name" name="name" placeholder="Имя" required>
+                <input type="email" id="email" name="email" placeholder="Email" required>
+                <textarea name="messange" id="messenga" rows="5" placeholder="Сообщение ..."></textarea> <br>
+                <button type="submit">Отправить</button>
+
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="footer__content container">
+            <div>
+                <img src="./image/logo.png" alt="Logo">
+            </div>
+            <div class="footer__socials">
+                <a href="https://instagram.com" target="_blank"> <img src="./image/instagram.png" alt="instagram"></a>
+                <a href="https://facebook.com" target="_blank"><img src="./image/facebook.png" alt="facebook"
+                        class="facebook"></a>
+                <a href="https://gmail.com" target="_blank"><img src="./image/email.png" alt="gmail"></a>
+            </div>
+            <div>
+                <p>+380 (96 ) 119 54 04</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
